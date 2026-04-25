@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: LuciaSanchez
+  
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=LuciPetNest;trustServerCertificate=true;encrypt=false
+    username: sa
+    password: Admin123456!
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+        implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServer2012Dialect
+        format_sql: true
+    show-sql: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+logging:
+  level:
+    root: INFO
+    vallegrande.edu.LuciaSanchez: DEBUG
