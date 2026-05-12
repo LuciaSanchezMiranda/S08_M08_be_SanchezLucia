@@ -5,7 +5,7 @@ import java.time.LocalDateTime;
 import lombok.*;
 
 @Entity
-@Table(name = "solicitud_cita", schema = "dbo")
+@Table(name = "SolicitudCita", schema = "dbo")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -36,10 +36,10 @@ public class SolicitudCita {
     private String mensaje;
 
     @Column(name = "Estado", length = 20)
-    private String estado = "Pendiente";
+    private String estado;
 
     @Column(name = "FechaCreacion")
-    private LocalDateTime fechaCreacion = LocalDateTime.now();
+    private LocalDateTime fechaCreacion;
 
     @Column(name = "FechaActualizacion")
     private LocalDateTime fechaActualizacion;
